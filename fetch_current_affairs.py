@@ -23,8 +23,11 @@ from bs4 import BeautifulSoup
 
 
 FEEDS: Tuple[Tuple[str, str], ...] = (
-    ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
-    ("The Indian Express", "https://indianexpress.com/section/india/feed/"),
+    "https://pib.gov.in",
+    "https://thehindu.com",
+    "https://livemint.com"
+]
+,
 )
 USER_AGENT = "CurrentAffairsDigest/1.0 (RSS reader)"
 LOGGER = logging.getLogger("current_affairs")
