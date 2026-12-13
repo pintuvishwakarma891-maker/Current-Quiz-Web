@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-13",
+  "isSample": true,
+  "items": [
+    {
+      "id": "polity-federalism",
+      "category": "Polity",
+      "exam": "UPSC",
+      "title": "Fiscal federalism: who does what?",
+      "bullets": [
+        "The Constitution distributes legislative and financial powers between the Union and states.",
+        "The Finance Commission recommends how divisible tax proceeds are shared.",
+        "Local bodies receive support through state finance commissions and tied or untied grants."
+      ],
+      "takeaway": "Revise Articles 280 and 243I, plus the role of the Finance Commission."
+    },
+    {
+      "id": "economy-inflation",
+      "category": "Economy",
+      "exam": "Both",
+      "title": "Inflation, in the policy toolkit",
+      "bullets": [
+        "The RBI uses the policy repo rate as a key instrument under India's flexible inflation-targeting framework.",
+        "The Monetary Policy Committee has six members, with three nominated by the Union government.",
+        "Headline CPI inflation includes food and fuel; core measures commonly exclude them."
+      ],
+      "takeaway": "Know the MPC's composition, mandate and the difference between CPI and WPI."
+    },
+    {
+      "id": "science-space",
+      "category": "Science & Tech",
+      "exam": "Both",
+      "title": "How a satellite stays in orbit",
+      "bullets": [
+        "A satellite remains in orbit when its forward velocity and Earth's gravitational pull balance in free fall.",
+        "Low Earth orbit generally extends to about 2,000 km above Earth's surface.",
+        "Geostationary satellites orbit above the equator and match Earth's rotation."
+      ],
+      "takeaway": "Compare LEO, polar and geostationary orbits by altitude, period and use."
+    },
+    {
+      "id": "environment-wetlands",
+      "category": "Environment",
+      "exam": "UPSC",
+      "title": "Wetlands: nature's water filters",
+      "bullets": [
+        "Wetlands store water, moderate floods and provide habitat for diverse species.",
+        "The Ramsar Convention is an intergovernmental treaty for wetland conservation.",
+        "India's Wetlands (Conservation and Management) Rules were notified in 2017."
+      ],
+      "takeaway": "Remember the Ramsar Convention (1971) and the wise-use principle."
+    },
+    {
+      "id": "international-un",
+      "category": "International",
+      "exam": "Both",
+      "title": "The UN and its principal organs",
+      "bullets": [
+        "The United Nations was founded in 1945 and has six principal organs.",
+        "The Security Council has 15 members: five permanent and ten elected members.",
+        "The International Court of Justice is the UN's principal judicial organ, based in The Hague."
+      ],
+      "takeaway": "Memorise the six organs and distinguish the ICJ from the International Criminal Court."
+    },
+    {
+      "id": "schemes-dbtl",
+      "category": "Schemes & Awards",
+      "exam": "SSC",
+      "title": "Direct Benefit Transfer basics",
+      "bullets": [
+        "DBT transfers eligible benefits directly to beneficiaries' bank accounts.",
+        "The approach aims to reduce intermediaries and improve transparency in delivery.",
+        "Aadhaar may be used for identity verification where applicable under programme rules."
+      ],
+      "takeaway": "For exams, connect DBT with JAM: Jan Dhan, Aadhaar and Mobile."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Which Article provides for the constitution of the Finance Commission?",
+      "options": ["Article 263", "Article 280", "Article 324", "Article 356"],
+      "answer": 1,
+      "explanation": "Article 280 provides for a Finance Commission, normally constituted by the President every five years or earlier."
+    },
+    {
+      "id": "q2",
+      "question": "How many members are there in India's Monetary Policy Committee?",
+      "options": ["Four", "Five", "Six", "Eight"],
+      "answer": 2,
+      "explanation": "The MPC has six members: three from the RBI and three appointed by the Central Government."
+    },
+    {
+      "id": "q3",
+      "question": "The Ramsar Convention is primarily concerned with the conservation of…",
+      "options": ["Deserts", "Wetlands", "Mountain glaciers", "Coral reefs"],
+      "answer": 1,
+      "explanation": "The Ramsar Convention is an international treaty for the conservation and wise use of wetlands."
+    },
+    {
+      "id": "q4",
+      "question": "Where is the International Court of Justice headquartered?",
+      "options": ["Geneva", "New York", "Vienna", "The Hague"],
+      "answer": 3,
+      "explanation": "The ICJ is based at the Peace Palace in The Hague, Netherlands."
+    },
+    {
+      "id": "q5",
+      "question": "In the JAM trinity, what does the letter 'M' stand for?",
+      "options": ["Microfinance", "Mobile", "Monetary policy", "Market access"],
+      "answer": 1,
+      "explanation": "JAM stands for Jan Dhan, Aadhaar and Mobile, the three enablers associated with direct benefit delivery."
+    }
+  ],
+  "oneLiners": [
+    { "id": "ol1", "text": "Finance Commission — Article 280 of the Constitution." },
+    { "id": "ol2", "text": "Ramsar Convention — adopted in 1971; wetlands conservation." },
+    { "id": "ol3", "text": "ICJ — principal judicial organ of the UN; seat at The Hague." },
+    { "id": "ol4", "text": "India's MPC — six members under the RBI Act, 1934." }
+  ]
+}

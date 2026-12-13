@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f7f2">
+    <meta name="description" content="A five-minute current affairs digest and daily micro-quiz for competitive exam prep.">
+    <title>5-Min Current &amp; Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="5-Min home">
+          <span class="brand-mark">5<span>m</span></span>
+          <span class="brand-name">current<span>&amp;</span>quiz</span>
+        </a>
+        <div class="topbar-right">
+          <span class="today-date" id="today-date"></span>
+          <div class="streak-pill" aria-label="Daily streak">
+            <span aria-hidden="true">✦</span><strong id="streak-count">0</strong><span>day streak</span>
+          </div>
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.3 8.3 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="live-dot"></span> YOUR DAILY KNOWLEDGE DOSE</div>
+            <h1 id="hero-title">Big goals.<br><span>Small sprints.</span></h1>
+            <p>Current affairs, minus the overwhelm. Get exam-ready in the time it takes to make chai.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#digest">Start today's sprint <span aria-hidden="true">↘</span></a>
+              <div class="sprint-timer" id="timer-widget">
+                <span class="timer-icon" aria-hidden="true">◷</span>
+                <span class="timer-copy"><strong id="timer-display">05:00</strong><small>morning sprint</small></span>
+                <button type="button" id="timer-toggle" aria-label="Start five-minute sprint">Start</button>
+              </div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="sun-disc"><span>5</span><small>MIN</small></div>
+            <div class="art-note note-top"><span>✦</span> Learn a little</div>
+            <div class="art-note note-bottom">A lot more ready <span>↗</span></div>
+            <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div>
+          </div>
+          <div class="hero-bottom">
+            <span>MADE FOR YOUR NEXT BIG THING</span>
+            <div class="exam-tags"><span>UPSC</span><span>SSC</span><span>STATE PSC</span></div>
+            <span class="hero-note">ONE DAY AT A TIME <b>↗</b></span>
+          </div>
+        </section>
+
+        <section class="progress-strip" aria-label="Today's progress">
+          <div class="progress-label"><span class="progress-icon">✳</span><div><strong>You're showing up.</strong><small id="progress-copy">Let's make today count.</small></div></div>
+          <div class="progress-meter" aria-label="Digest reading progress"><div id="progress-fill"></div></div>
+          <div class="progress-count"><strong id="read-count">0</strong><span> / <span id="total-count">0</span> read</span></div>
+        </section>
+
+        <section class="digest-section" id="digest" aria-labelledby="digest-title">
+          <div class="section-heading">
+            <div><div class="eyebrow section-kicker">THE QUICK BRIEF <span>·</span> <span id="digest-date"></span></div><h2 id="digest-title">Today's current affairs<span class="heading-dot">.</span></h2></div>
+            <label class="filter-wrap"><span class="sr-only">Filter by exam</span><select id="exam-filter"><option value="all">All exam topics</option><option value="UPSC">UPSC focus</option><option value="SSC">SSC focus</option><option value="Both">UPSC + SSC</option></select><span aria-hidden="true">⌄</span></label>
+          </div>
+          <div class="category-legend" aria-label="Topics covered"><span><i class="legend-dot violet"></i>Polity</span><span><i class="legend-dot mint"></i>Economy</span><span><i class="legend-dot yellow"></i>Science &amp; Tech</span><span><i class="legend-dot coral"></i>Environment</span><span><i class="legend-dot blue"></i>World</span><span><i class="legend-dot pink"></i>Schemes &amp; more</span><span><i class="legend-dot orange"></i>Sports</span></div>
+          <div class="card-grid" id="digest-grid" aria-live="polite"></div>
+          <p class="source-note" id="source-note">Sample study material · Always verify latest facts from official sources.</p>
+        </section>
+
+        <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+          <div class="quiz-heading">
+            <div><div class="eyebrow section-kicker">LOCK IT IN <span>·</span> <span id="quiz-count">5 QUESTIONS</span></div><h2 id="quiz-title">Tiny quiz. <span>Big brain.</span></h2><p>A quick check-in to make today's facts stick.</p></div>
+            <div class="quiz-stats"><div><strong id="accuracy-stat">—</strong><small>all-time accuracy</small></div><span class="stats-divider"></span><div><strong id="quiz-streak-stat">0 <span>✦</span></strong><small>quiz streak</small></div></div>
+          </div>
+          <div class="quiz-layout">
+            <div class="quiz-card" id="quiz-card">
+              <div class="quiz-progress-row"><span id="question-number">QUESTION 1 / 5</span><span id="quiz-progress-text">0 answered</span></div>
+              <div class="quiz-progress-track"><div id="quiz-progress-fill"></div></div>
+              <div id="question-content" class="question-content"></div>
+              <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+              <div class="quiz-controls"><span class="keyboard-hint">TIP: PRESS <kbd>1</kbd>–<kbd>4</kbd> TO ANSWER</span><button class="button button-violet" id="next-question" type="button" disabled>Next question <span aria-hidden="true">→</span></button></div>
+            </div>
+            <aside class="one-liner-card">
+              <div class="one-liner-top"><span class="one-liner-icon">✳</span><div><div class="eyebrow">POCKET REVISION</div><h3>One-liner tracker</h3></div></div>
+              <p>Little facts, ready when you are. Tap to mark the ones you've got.</p>
+              <div id="one-liner-list" class="one-liner-list"></div>
+              <div class="mastered-count"><span id="mastered-count">0</span> / <span id="one-liner-total">0</span> mastered <span aria-hidden="true">↗</span></div>
+            </aside>
+          </div>
+        </section>
+        <footer><span class="footer-mark">5m</span><span>Consistency is a superpower. See you tomorrow.</span><span class="footer-right">STAY CURIOUS <b>✳</b></span></footer>
+      </main>
+    </div>
+  </body>
+</html>
