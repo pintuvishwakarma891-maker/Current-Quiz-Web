@@ -17,6 +17,11 @@ from urllib.request import Request, urlopen
 
 from fetch_current_affairs import collect_news
 
+rss_urls = [
+    "https://pib.gov.in",
+    "https://thehindu.com",
+    "https://livemint.com"
+]
 
 LOGGER = logging.getLogger("update_news")
 INDIA_TIMEZONE = timezone(timedelta(hours=5, minutes=30))
