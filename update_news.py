@@ -8,7 +8,6 @@ from google import genai
 from google.genai import types
 from pydantic import BaseModel
 
-
 # 1. Exact JSON structure for your website
 class NewsItem(BaseModel):
     id: str
