@@ -138,8 +138,9 @@ def generate_digest(raw_news):
     {json.dumps(raw_news, ensure_ascii=False)}
     """
 
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
+        model=model,
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
@@ -155,11 +156,11 @@ if __name__ == "__main__":
     news_list = fetch_raw_news()
     
     if not news_list:
-        raise RuntimeError("All primary and fallback news feeds failed. Aborting update to preserve existing daily_digest.json.")
+        raise RuntimeError("All primary and fallback news feeds failed. Aborting update to preserve existing news.json.")
 
     print(f"Collected {len(news_list)} articles. Generating Hindi digest via Gemini AI...")
     final_json = generate_digest(news_list)
     
-    with open("daily_digest.json", "w", encoding="utf-8") as f:
+    with open("news.json", "w", encoding="utf-8") as f:
         f.write(final_json)
-    print("SUCCESS: daily_digest.json has been updated!")
+    print("SUCCESS: news.json has been updated!")

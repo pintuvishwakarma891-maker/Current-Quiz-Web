@@ -31,7 +31,7 @@ jobs:
         run: python update_news.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
 
       - name: Commit and push updated news
         shell: bash
@@ -47,7 +47,7 @@ jobs:
           fi
 
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "418982749+github-actions[bot]@users.noreply.github.com"
           git add news.json
           git commit -m "chore: update daily news"
           git push origin "HEAD:${GITHUB_REF_NAME}"
