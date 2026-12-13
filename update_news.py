@@ -8,6 +8,12 @@ from google import genai
 from google.genai import types
 from pydantic import BaseModel
 
+feeds = [
+    ("PIB India", "https://pib.gov.in"),
+    ("The Hindu National", "https://thehindu.com"),
+    ("LiveMint Economy", "https://livemint.com")
+]
+
 # 1. Exact JSON structure for your website
 class NewsItem(BaseModel):
     id: str
@@ -112,7 +118,7 @@ def generate_digest(raw_news):
     if not api_key:
         raise ValueError("GEMINI_API_KEY is missing or empty in GitHub Secrets!")
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, vertexai=True)
     today_date = datetime.now().strftime("%Y-%m-%d")
 
     prompt = f"""
