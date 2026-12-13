@@ -52,15 +52,15 @@ def fetch_raw_news():
     }
 
     primary_feeds = [
-        ("PIB India", "https://pib.gov.in"),
-        ("The Hindu National", "https://thehindu.com"),
-        ("Indian Express", "https://indianexpress.com")
+        ("PIB India", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+        ("The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss"),
+        ("Indian Express", "https://indianexpress.com/section/india/feed/")
     ]
 
     fallback_feeds = [
-        ("LiveMint Economy", "https://livemint.com"),
-        ("Business Standard", "https://business-standard.com"),
-        ("DD News National", "https://ddnews.gov.in")
+        ("LiveMint Economy", "https://www.livemint.com/rss/news"),
+        ("Business Standard", "https://www.business-standard.com/rss/latest.rss"),
+        ("DD News National", "https://ddnews.gov.in/rss")
     ]
 
     raw_items = []
@@ -139,15 +139,28 @@ def generate_digest(raw_news):
     """
 
     model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
-    response = client.models.generate_content(
-        model=model,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=DailyDigest,
-            temperature=0.3
-        )
+    fallback_model = "gemini-3.5-flash-lite"
+    config = types.GenerateContentConfig(
+        response_mime_type="application/json",
+        response_schema=DailyDigest,
+        temperature=0.3
     )
+
+    try:
+        response = client.models.generate_content(
+            model=model,
+            contents=prompt,
+            config=config
+        )
+    except Exception as error:
+        if model == fallback_model or "404" not in str(error).lower():
+            raise
+        print(f"WARNING: Model {model} unavailable ({error}). Retrying with {fallback_model}.")
+        response = client.models.generate_content(
+            model=fallback_model,
+            contents=prompt,
+            config=config
+        )
 
     return response.text
 
