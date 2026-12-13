@@ -139,7 +139,7 @@ def generate_digest(raw_news):
     """
 
     response = client.models.generate_content(
-        model="ggemini-3.5-flash-lite",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
