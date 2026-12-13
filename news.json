@@ -1,121 +1,158 @@
 {
   "date": "2026-12-13",
-  "isSample": true,
+  "isSample": false,
   "items": [
     {
-      "id": "polity-federalism",
+      "id": "polity-constitutional-amendment",
       "category": "Polity",
       "exam": "UPSC",
-      "title": "Fiscal federalism: who does what?",
+      "title": "संविधान (107वां संशोधन) अधिनियम, 2026 को राष्ट्रपति की मंजूरी मिली",
       "bullets": [
-        "The Constitution distributes legislative and financial powers between the Union and states.",
-        "The Finance Commission recommends how divisible tax proceeds are shared.",
-        "Local bodies receive support through state finance commissions and tied or untied grants."
+        "केन्द्रीय मंत्री श्री अर्जुन राम मेघवाल ने नए संशोधन को राष्ट्रपति की स्वीकृति मिलने पर स्वागत किया।",
+        "यह संशोधन विधायी और प्रशासनिक मामलों में सुधार से संबंधित है।",
+        "इससे देश की न्याय प्रणाली और संवैधानिक ढांचे को और अधिक मजबूती मिलेगी।"
       ],
-      "takeaway": "Revise Articles 280 and 243I, plus the role of the Finance Commission."
+      "takeaway": "भारतीय संविधान के संशोधन और उनकी प्रक्रियाएं यूपीएससी प्रीलिम्स के लिए अत्यंत महत्वपूर्ण हैं।"
     },
     {
-      "id": "economy-inflation",
-      "category": "Economy",
-      "exam": "Both",
-      "title": "Inflation, in the policy toolkit",
-      "bullets": [
-        "The RBI uses the policy repo rate as a key instrument under India's flexible inflation-targeting framework.",
-        "The Monetary Policy Committee has six members, with three nominated by the Union government.",
-        "Headline CPI inflation includes food and fuel; core measures commonly exclude them."
-      ],
-      "takeaway": "Know the MPC's composition, mandate and the difference between CPI and WPI."
-    },
-    {
-      "id": "science-space",
+      "id": "science-ayurveda-congress",
       "category": "Science & Tech",
       "exam": "Both",
-      "title": "How a satellite stays in orbit",
+      "title": "भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस का आयोजन",
       "bullets": [
-        "A satellite remains in orbit when its forward velocity and Earth's gravitational pull balance in free fall.",
-        "Low Earth orbit generally extends to about 2,000 km above Earth's surface.",
-        "Geostationary satellites orbit above the equator and match Earth's rotation."
+        "सीसीआरएएस ने भुवनेश्वर में आयोजित 11वें विश्व आयुर्वेद कांग्रेस में एजीएनआइ 4.0 के लिए रुचि अभिव्यक्ति शुरू की।",
+        "इसका उद्देश्य आयुर्वेद अनुसंधान और विकास को वैश्विक स्तर पर बढ़ावा देना है।",
+        "यह पहल पारंपरिक चिकित्सा पद्धतियों में तकनीकी नवाचार को प्रोत्साहित करती है।"
       ],
-      "takeaway": "Compare LEO, polar and geostationary orbits by altitude, period and use."
+      "takeaway": "आयुर्वेद और पारंपरिक चिकित्सा से जुड़ी सरकारी पहलें परीक्षा के विज्ञान और प्रौद्योगिकी खंड के लिए उपयोगी हैं।"
     },
     {
-      "id": "environment-wetlands",
-      "category": "Environment",
-      "exam": "UPSC",
-      "title": "Wetlands: nature's water filters",
-      "bullets": [
-        "Wetlands store water, moderate floods and provide habitat for diverse species.",
-        "The Ramsar Convention is an intergovernmental treaty for wetland conservation.",
-        "India's Wetlands (Conservation and Management) Rules were notified in 2017."
-      ],
-      "takeaway": "Remember the Ramsar Convention (1971) and the wise-use principle."
-    },
-    {
-      "id": "international-un",
-      "category": "International",
-      "exam": "Both",
-      "title": "The UN and its principal organs",
-      "bullets": [
-        "The United Nations was founded in 1945 and has six principal organs.",
-        "The Security Council has 15 members: five permanent and ten elected members.",
-        "The International Court of Justice is the UN's principal judicial organ, based in The Hague."
-      ],
-      "takeaway": "Memorise the six organs and distinguish the ICJ from the International Criminal Court."
-    },
-    {
-      "id": "schemes-dbtl",
+      "id": "schemes-ramp-conference",
       "category": "Schemes & Awards",
       "exam": "SSC",
-      "title": "Direct Benefit Transfer basics",
+      "title": "नई दिल्ली में राष्ट्रीय रैम्प (RAMP) सम्मेलन का आयोजन",
       "bullets": [
-        "DBT transfers eligible benefits directly to beneficiaries' bank accounts.",
-        "The approach aims to reduce intermediaries and improve transparency in delivery.",
-        "Aadhaar may be used for identity verification where applicable under programme rules."
+        "सूक्ष्म, लघु और मध्यम उद्यमों (MSME) के लिए राष्ट्रीय रैम्प सम्मेलन नई दिल्ली में आयोजित किया गया।",
+        "इस सम्मेलन का मुख्य उद्देश्य एमएसएमई क्षेत्र की प्रतिस्पर्धात्मकता को बढ़ाना है।",
+        "इसमें देश भर के प्रमुख नीति निर्माताओं और उद्योग विशेषज्ञों ने हिस्सा लिया।"
       ],
-      "takeaway": "For exams, connect DBT with JAM: Jan Dhan, Aadhaar and Mobile."
+      "takeaway": "RAMP योजना एमएसएमई क्षेत्र के विकास से जुड़ी है, जो एसएससी और यूपीएससी दोनों के लिए महत्वपूर्ण है।"
+    },
+    {
+      "id": "economy-laundry-industry",
+      "category": "Economy",
+      "exam": "SSC",
+      "title": "गिग इकॉनमी और लॉन्ड्रिंग उद्योग का बढ़ता दायरा",
+      "bullets": [
+        "छोटे शहरों में भी भारतीय अब घरेलू कार्यों को गिग वर्कर्स को आउटसोर्स कर रहे हैं।",
+        "नए उद्यमी कपड़े, जूते और अन्य घरेलू सामानों की सफाई के लिए पेशेवर सेवाएं शुरू कर रहे हैं।",
+        "यह सेवा क्षेत्र में रोजगार के नए अवसर पैदा कर रहा है।"
+      ],
+      "takeaway": "गिग इकॉनमी का बढ़ता प्रभाव आधुनिक भारतीय अर्थव्यवस्था की एक प्रमुख विशेषता है।"
+    },
+    {
+      "id": "environment-vilangad-rehabilitation",
+      "category": "Environment",
+      "exam": "UPSC",
+      "title": "विलांगड आपदा क्षेत्र में पुनर्वास में देरी पर असंतोष",
+      "bullets": [
+        "NIT कालिकट के अध्ययन दल द्वारा विलांगड को उच्च जोखिम वाला आपदा क्षेत्र घोषित किया गया था।",
+        "स्थानीय निवासी पुनर्वास में देरी के कारण नए सिरे से आंदोलन की चेतावनी दे रहे हैं।",
+        "यह जलवायु परिवर्तन और प्राकृतिक आपदाओं के बाद पुनर्वास की चुनौतियों को उजागर करता है।"
+      ],
+      "takeaway": "आपदा प्रबंधन और आपदा के बाद पुनर्वास यूपीएससी मुख्य परीक्षा (जीएस पेपर 3) का मुख्य विषय है।"
+    },
+    {
+      "id": "economy-mumbai-cyber-crime",
+      "category": "Economy",
+      "exam": "Both",
+      "title": "मुंबई पुलिस ने अमेरिकी नागरिकों को ठगने वाले अवैध कॉल सेंटर का भंडाफोड़ किया",
+      "bullets": [
+        "मुंबई के पवई में अमेरिकी नागरिकों को निशाना बनाने वाले एक अवैध कॉल सेंटर का पर्दाफाश हुआ।",
+        "आरोपी अमेरिकी बिक्री अधिकारी बनकर फार्मास्यूटिकल्स दवाएं बेचने के नाम पर ठगी कर रहे थे।",
+        "पुलिस ग्राहकों के डेटाबेस के स्रोत की गहन जांच कर रही है।"
+      ],
+      "takeaway": "साइबर अपराध और अंतर्राष्ट्रीय धोखाधड़ी वर्तमान समय में आंतरिक सुरक्षा के लिए एक बड़ी चुनौती हैं।"
     }
   ],
   "quiz": [
     {
       "id": "q1",
-      "question": "Which Article provides for the constitution of the Finance Commission?",
-      "options": ["Article 263", "Article 280", "Article 324", "Article 356"],
+      "question": "हाल ही में राष्ट्रपति की मंजूरी पाने वाला संविधान संशोधन कौन सा है?",
+      "options": [
+        "संविधान (105वां संशोधन) अधिनियम",
+        "संविधान (107वां संशोधन) अधिनियम, 2026",
+        "संविधान (110वां संशोधन) अधिनियम",
+        "संविधान (100वां संशोधन) अधिनियम"
+      ],
       "answer": 1,
-      "explanation": "Article 280 provides for a Finance Commission, normally constituted by the President every five years or earlier."
+      "explanation": "केन्द्रीय मंत्री अर्जुन राम मेघवाल ने संविधान (107वां संशोधन) अधिनियम, 2026 को राष्ट्रपति की मंजूरी मिलने का स्वागत किया।"
     },
     {
       "id": "q2",
-      "question": "How many members are there in India's Monetary Policy Committee?",
-      "options": ["Four", "Five", "Six", "Eight"],
-      "answer": 2,
-      "explanation": "The MPC has six members: three from the RBI and three appointed by the Central Government."
+      "question": "11वें विश्व आयुर्वेद कांग्रेस का आयोजन कहाँ किया गया?",
+      "options": [
+        "नई दिल्ली",
+        "भुवनेश्वर",
+        "बेंगलुरु",
+        "वाराणसी"
+      ],
+      "answer": 1,
+      "explanation": "सीसीआरएएस ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में एजीएनआइ 4.0 के लिए रुचि अभिव्यक्ति शुरू की।"
     },
     {
       "id": "q3",
-      "question": "The Ramsar Convention is primarily concerned with the conservation of…",
-      "options": ["Deserts", "Wetlands", "Mountain glaciers", "Coral reefs"],
-      "answer": 1,
-      "explanation": "The Ramsar Convention is an international treaty for the conservation and wise use of wetlands."
+      "question": "राष्ट्रीय रैम्प (RAMP) सम्मेलन का आयोजन किस शहर में किया गया?",
+      "options": [
+        "मुंबई",
+        "कोलकाता",
+        "नई दिल्ली",
+        "चेन्नई"
+      ],
+      "answer": 2,
+      "explanation": "राष्ट्रीय रैम्प सम्मेलन नई दिल्ली में आयोजित किया गया है जो एमएसएमई क्षेत्र से जुड़ा है।"
     },
     {
       "id": "q4",
-      "question": "Where is the International Court of Justice headquartered?",
-      "options": ["Geneva", "New York", "Vienna", "The Hague"],
-      "answer": 3,
-      "explanation": "The ICJ is based at the Peace Palace in The Hague, Netherlands."
+      "question": "विलांगड को किस संस्थान की रिपोर्ट के आधार पर उच्च जोखिम वाला आपदा क्षेत्र घोषित किया गया था?",
+      "options": [
+        "IIT बॉम्बे",
+        "NIT कालिकट",
+        "IIT मद्रास",
+        "IISc बैंगलोर"
+      ],
+      "answer": 1,
+      "explanation": "विलांगड को नेशनल इंस्टीट्यूट ऑफ टेक्नोलॉजी-कालिकट (NIT-Calicut) की अध्ययन टीम द्वारा उच्च जोखिम वाला क्षेत्र बताया गया था।"
     },
     {
       "id": "q5",
-      "question": "In the JAM trinity, what does the letter 'M' stand for?",
-      "options": ["Microfinance", "Mobile", "Monetary policy", "Market access"],
-      "answer": 1,
-      "explanation": "JAM stands for Jan Dhan, Aadhaar and Mobile, the three enablers associated with direct benefit delivery."
+      "question": "मुंबई पुलिस ने किस स्थान पर अमेरिकी नागरिकों को ठगने वाले अवैध कॉल सेंटर का भंडाफोड़ किया?",
+      "options": [
+        "बांद्रा",
+        "अंधेरी",
+        "पवई",
+        "कोलाबा"
+      ],
+      "answer": 2,
+      "explanation": "मुंबई पुलिस ने पवई में अमेरिकी नागरिकों को निशाना बनाने वाले अवैध कॉल सेंटर का भंडाफोड़ किया।"
     }
   ],
   "oneLiners": [
-    { "id": "ol1", "text": "Finance Commission — Article 280 of the Constitution." },
-    { "id": "ol2", "text": "Ramsar Convention — adopted in 1971; wetlands conservation." },
-    { "id": "ol3", "text": "ICJ — principal judicial organ of the UN; seat at The Hague." },
-    { "id": "ol4", "text": "India's MPC — six members under the RBI Act, 1934." }
+    {
+      "id": "ol1",
+      "text": "संविधान (107वां संशोधन) अधिनियम, 2026 को हाल ही में राष्ट्रपति की मंजूरी मिली है।"
+    },
+    {
+      "id": "ol2",
+      "text": "11वें विश्व आयुर्वेद कांग्रेस का आयोजन ओडिशा के भुवनेश्वर शहर में किया गया।"
+    },
+    {
+      "id": "ol3",
+      "text": "राष्ट्रीय रैम्प (RAMP) सम्मेलन का आयोजन सूक्ष्म, लघु और मध्यम उद्यमों को बढ़ावा देने के लिए नई दिल्ली में किया गया।"
+    },
+    {
+      "id": "ol4",
+      "text": "मुंबई पुलिस ने पवई क्षेत्र में विदेशी नागरिकों के साथ ठगी करने वाले एक अवैध कॉल सेंटर का भंडाफोड़ किया है।"
+    }
   ]
 }
