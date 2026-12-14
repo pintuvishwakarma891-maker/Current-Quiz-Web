@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import urllib.request
 import feedparser
 from bs4 import BeautifulSoup
@@ -34,6 +35,20 @@ class DailyDigest(BaseModel):
     items: list[NewsItem]
     quiz: list[QuizQuestion]
     oneLiners: list[OneLiner]
+
+def is_retryable_gemini_error(error):
+    status = getattr(error, "status_code", None)
+    if status is None:
+        status = getattr(error, "code", None)
+
+    status_text = str(status)
+    error_text = str(error).upper()
+    return (
+        status_text in {"408", "429", "500", "502", "503", "504"}
+        or "RESOURCE_EXHAUSTED" in error_text
+        or "UNAVAILABLE" in error_text
+        or "DEADLINE_EXCEEDED" in error_text
+    )
 
 # 2. Fetch news with browser headers & automatic fallback
 def fetch_single_feed(url, headers):
@@ -139,30 +154,52 @@ def generate_digest(raw_news):
     """
 
     model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
-    fallback_model = "gemini-3.5-flash-lite"
+    fallback_model = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-2.5-flash-lite").strip()
     config = types.GenerateContentConfig(
         response_mime_type="application/json",
         response_schema=DailyDigest,
         temperature=0.3
     )
 
-    try:
-        response = client.models.generate_content(
-            model=model,
-            contents=prompt,
-            config=config
-        )
-    except Exception as error:
-        if model == fallback_model or "404" not in str(error).lower():
-            raise
-        print(f"WARNING: Model {model} unavailable ({error}). Retrying with {fallback_model}.")
-        response = client.models.generate_content(
-            model=fallback_model,
-            contents=prompt,
-            config=config
-        )
+    models = [model]
+    if fallback_model and fallback_model != model:
+        models.append(fallback_model)
 
-    return response.text
+    last_error = None
+    for model_index, candidate_model in enumerate(models):
+        for attempt in range(1, 4):
+            try:
+                return client.models.generate_content(
+                    model=candidate_model,
+                    contents=prompt,
+                    config=config
+                ).text
+            except Exception as error:
+                last_error = error
+                error_text = str(error).lower()
+                is_missing_model = "404" in error_text or "not found" in error_text
+
+                if is_retryable_gemini_error(error) and attempt < 3:
+                    delay = 2 ** attempt
+                    print(
+                        f"WARNING: Gemini model {candidate_model} returned a transient "
+                        f"{error}; retrying in {delay}s (attempt {attempt}/3)."
+                    )
+                    time.sleep(delay)
+                    continue
+
+                if model_index + 1 < len(models):
+                    if is_retryable_gemini_error(error) or is_missing_model:
+                        print(
+                            f"WARNING: Gemini model {candidate_model} unavailable "
+                            f"({error}). Retrying with {models[model_index + 1]}."
+                        )
+                        break
+
+                raise
+
+    raise last_error
+
 
 if __name__ == "__main__":
     print("Fetching daily news with fallback protection...")
